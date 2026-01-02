@@ -1,3 +1,4 @@
+## Running the UDP Server
 Start the Server Open your first terminal and run the Python script:
 
 python index.py
